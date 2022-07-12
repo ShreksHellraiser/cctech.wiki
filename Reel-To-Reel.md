@@ -1,6 +1,6 @@
 Reel to reels are larger and slightly more advanced than cassettes. They're a linear tape with a data "stream", but allow for absolute and relative seeking.
 
-## Peripheral
+## Peripheral Api
 `hasTape(): boolean`
 
 `read(characters: int): string`
