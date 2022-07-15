@@ -1,4 +1,4 @@
-Reel to reels are larger and slightly more advanced than cassettes. They're a linear tape with a data "stream", but allow for absolute and relative seeking.
+Reel to reels are larger and slightly more advanced than cassettes. They're a linear tape with a data "stream", but allow for absolute and relative seeking. To add length to a tape right click with it in your hand and some extra tape in your inventory.
 
 ## Peripheral Api
 `hasTape(): boolean`
