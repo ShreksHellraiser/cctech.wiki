@@ -1,4 +1,4 @@
-Cassettes are a simple tape format. They offer a linear data "stream" with only relative movements along the tape.
+Cassettes are a simple tape format. They offer a linear data "stream" with only relative movements along the tape. To add length to a tape right click with it in your hand and some extra tape in your inventory.
 
 ## Peripheral API
 `hasTape(): boolean`
