@@ -1,16 +1,31 @@
 Cassettes are a simple tape format. They offer a linear data "stream" with only relative movements along the tape. To add length to a tape right click with it in your hand and some extra tape in your inventory.
 
 ## Peripheral API
-`hasTape(): boolean`
+```lua
+---@return boolean
+hasTape()
 
-`read(characters: int): string`
+---@param characters nil|integer
+---@param async nil|boolean
+---@return string
+read(characters, async)
 
-`write(string): boolean`
+---@param string string
+---@param async nil|boolean
+---@return boolean
+write(string, async)
 
-`seek(offset: int): boolean`
+---@param offset integer
+---@param async nil|boolean
+---@return integer
+seek(offset, async)
 
-`setLabel(label: string): boolean`
+---@param label string
+---@return boolean
+setLabel(label)
 
-`clearLabel(): boolean`
+---@return boolean
+clearLabel()
+```
 
-`write`, and `seek` return a boolean indicating success, if it's true the operation completed as expected, otherwise it was interrupted by the end of the tape being reached. When the end of tape is reached during a `read` call the string will be cut off (so if you're at the end of the tape and attempt to read any amount of data, you'll receive an empty string).
+`write`, and `seek` return a boolean indicating success, if it's true the operation completed as expected, otherwise it was interrupted by the end of the tape being reached. Reading past the end of a tape will result in an error (not sure about this currently, kinda WIP).
